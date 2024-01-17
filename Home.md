@@ -56,7 +56,7 @@ pom.xml
 
 * Again raised a PR(Pull Request) for merge this code from release branch to main branch and  and  i have added branch protection rules like it is restrict to admins and developers Teams give permissions to devops teams and finally merged the code into main branch by Deveops team.
 
-*If we found any bugs in production  we create a hotfix branch work on bugs. once bugs are resolved .merged this code to main branch and dev branch.
+*If we found any bugs in production  we create a hotfix branch and work on bugs. once bugs are resolved .merged this code to main branch and dev branch.
 
         
 
