@@ -4,13 +4,20 @@ GITHUB BRANCHING STRATEGY WORK FLOW :
 
 
 *  Created a Dummy organization in Github and Name of the Organization is CTMSS-PRIVATE-LIMITED.
+
 * I Created a Repository and Repository Name is branching-strategy. Repository link 
  https://github.com/CTMSS-PRIVATE-LIMITED/branching-strategy .
+
 * Created  below branches  in Repository.
+
 Main - This  main branch used for production releases. 
+
 Dev - Once Developers ready with their code in the feature branches merged to Dev branch.
+
 Feature- to develop new features that branches off the dev branch 
+
 Release- help prepare a new production release; usually branched from the develop branch and must be merged back to both develop and main.
+
 Hotfix- hotfix branches creates from a bug that has been discovered and must be resolved; it enables developers to keep working on their own changes on the develop branch while the bug is being fixed.
 
 
@@ -19,6 +26,7 @@ Hotfix- hotfix branches creates from a bug that has been discovered and must be 
 2) Developer
 3) Devops
 4) QA
+
 * Created below Members in the repository
 1) Praveen
 2) Shashi
@@ -36,6 +44,7 @@ src/main/webapp
 target
 Jenkinsfile
 pom.xml
+
 * After  adding above files into feature branch  in git . To push these files into feature branch in github by using below commands.
        git status
        git commit -am "GE-VERNOVA-BS-updated pom.xml"
